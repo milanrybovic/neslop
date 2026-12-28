@@ -1,0 +1,4 @@
+interface:
+  display_name: "NESLOP!"
+  short_description: "Prvá pomoc pri otrave generickou grafikou."
+  default_prompt: "Použi $neslop na nový plagát alebo redizajn existujúceho z fotky. Najprv sa ma krátko opýtaj."
