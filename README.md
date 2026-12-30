@@ -1,66 +1,65 @@
-# NESLOP! — AI grafika bez slopu / AI graphics without the slop
+# NESLOP!
 
-**SK** · NESLOP! pomáha AI navrhnúť plagát, pozvánku alebo cenník zo zadania či fotky. Hľadá detail, podľa ktorého ľudia spoznajú tvoj podnik, aj keď zakryješ jeho názov.
+**An AI design skill for posters, invitations and price lists.** Start with a brief or a photo of a design you want to improve. NESLOP! looks for the detail that would still give your business away if someone covered up its name.
 
-**EN** · NESLOP! helps AI design a poster, invitation or price list from a brief or a photo. It looks for a detail people would recognise even if you covered up the name of the business.
+**[Download NESLOP! 2.3.0][zip]** · [Install](#install) · [Try it](#try-it) · [Read the skill](neslop/SKILL.md) · [Slovak edition][sk]
 
-**[Stiahnuť skill / Download the skill][zip]** · [Slovensky](#slovensky) · [English](#english) · [SKILL.md](neslop/SKILL.md)
+![Before and after a Christmas market menu redesign. The original shows bottles on wooden signs. The redesign lines up the prices beside a glass of ice that turns into snowy mountains.](docs/neslop.webp)
 
-![Pôvodný cenník a nový návrh s horami v pohári. A Christmas market price list before and after the redesign, with ice turning into mountains.](docs/neslop.webp)
+*The same three drinks, the same prices, the original Slovak headline. On the right, the ice in the glass becomes a mountain range. Look closely and you’ll spot a skier and a cable car.*
 
-## Slovensky
+## Install
 
-Na oboch cenníkoch sú tie isté tri nápoje za rovnaké ceny. Vpravo sa ľad v pohári mení na zasnežené hory. Ak sa pozrieš bližšie, nájdeš aj lyžiara a lanovku.
+If your app supports skill imports, upload **[neslop-2.3.0.zip][zip]**. Choose this file under **Assets** on the [release page][release]. The automatically generated source archives contain the whole repository.
 
-NESLOP! sa najprv krátko opýta, kde bude grafika použitá a čo má na nej zostať. Pri redizajne skontroluje údaje z predlohy. Štandardne navrhne tri rôzne riešenia, vysvetlí ich a jedno odporučí. Keď si vyberieš, ďalšie úpravy robí už len na vybranom návrhu.
+For Codex, run this command in your project with the [Skills CLI](https://github.com/vercel-labs/skills).
 
-### Ako začať
+```sh
+npx skills add milanrybovic/neslop --skill neslop --agent codex
+```
 
-[Stiahni si NESLOP! 2.2.0][zip] a vyber si jeden spôsob inštalácie.
+For a manual install, extract the ZIP and copy the entire [`neslop` folder](neslop) into your app’s skills directory. Keep `SKILL.md` and `agents/openai.yaml` together.
 
-- **Import zo ZIP** · Ak aplikácia podporuje import skillov, nahraj stiahnutý ZIP. Pozri si [návod pre ChatGPT a Claude][guide].
-- **Ručná inštalácia** · Rozbaľ ZIP a skopíruj celý priečinok [`neslop`](neslop) do adresára so skillmi.
+## Try it
 
-### Príklady zadaní
+### Redesign a menu from a photo
 
-**Redizajn z fotky** · Prilož fotku cenníka.
+Attach the original, then ask for the change that matters most.
 
-> Použi $neslop. Prerob tento cenník tak, aby sa dal prečítať aj z radu pred stánkom. Zachovaj názvy, objemy a ceny.
+> Use $neslop to redesign this menu so people can read the prices while waiting in line. Keep every item, serving size and price exactly as shown. Ask me about anything hidden by glare.
 
-**Nový plagát** · Stačí začať nápadom.
+### Design a new poster
 
-> Použi $neslop. Navrhni plagát na večernú prehliadku skleníka. Každý návštevník dostane pri vstupe baterku. Ukáž mi tri návrhy.
+Give the skill a detail that sets the event apart.
 
-Skill je napísaný po slovensky. Jazyk rozhovoru a jazyk grafiky si môžeš zvoliť samostatne. Ak chat nevie vytvárať obrázky, NESLOP! pripraví rozloženie a zadanie pre generátor.
+> Use $neslop to design an A3 poster for an evening greenhouse tour. Every visitor gets a flashlight at the door. Show me three ideas for the front window.
 
-## English
+One concept might fill the page with a gardener’s plant label. Another might shine a flashlight through the veins of a leaf. A third might form a crescent moon in the gap between two leaves.
 
-Both menus show the same three drinks at the same prices. On the right, the ice in the glass turns into snowy mountains. Look closely and you’ll spot a skier and a cable car.
+### Refine one design
 
-NESLOP! starts with a few questions about where the design will appear and what to keep. For a redesign, it checks the details in the original. By default, it proposes three distinct designs, explains each one and recommends a favourite. Once you pick one, it applies further changes to that design alone.
+> Use $neslop to turn the second concept into a 4:5 post. Keep the beam of light and make the date easier to read on a phone. Leave the other two designs alone.
 
-### Getting started
+### Get a critique first
 
-[Download NESLOP! 2.2.0][zip] and choose one installation method.
+> Use $neslop to review this poster without changing it. What can someone read from across the street? Give me the three most important fixes in order.
 
-- **ZIP import** · If your app supports importing skills, upload the ZIP file. The [illustrated guide for ChatGPT and Claude][guide] is in Slovak.
-- **Manual installation** · Unzip the archive and copy the entire [`neslop`](neslop) folder into your skills directory.
+## What to expect
 
-### Example prompts
+- **A short brief.** NESLOP! checks what you supplied and asks up to three questions about the setting, the content and the visual direction. Say “no questions” to skip this step. Missing facts get flagged.
+- **Distinct concepts.** By default, you get three approaches and a recommendation based on where the design will appear. Ask for one if you want a single option.
+- **A check against the original.** For a redesign, the skill asks which images to keep and checks names, prices, dates and labels against the source. Review the final copy before printing.
+- **Separate language choices.** You can discuss a design in English and keep the artwork in Slovak or another language.
 
-**Redesign from a photo** · Attach a photo of a price list.
+The result depends on the tools available in your app. With image and layout tools, the skill can generate artwork and typeset the copy separately. In a text-only chat, it provides a layout plan, the exact copy and an image prompt for each concept.
 
-> Use $neslop. Reply in English. Redesign this price list so people can read it while waiting in line at the stall. Keep all item names, serving sizes and prices exactly as shown.
+## Original Slovak edition
 
-**New poster** · Start with a detail about the event.
+The [Slovak 2.2.0 package][sk] and its [illustrated setup guide for ChatGPT and Claude][guide] remain available. Both editions use the same skill name, `neslop`. Install one edition at a time in a given skills directory.
 
-> Use $neslop. Reply in English and design a poster in English for an evening tour of a greenhouse. Each visitor gets a flashlight at the entrance. Show me three concepts.
+Created by [Milan Rybovič][guide].
 
-The skill instructions are in Slovak. You can choose the language of the conversation and the artwork separately. If your chat can’t create images, NESLOP! provides a layout and a prompt for an image generator.
-
----
-
-[Milan Rybovič][guide] · NESLOP! 2.2.0
-
-[zip]: https://github.com/milanrybovic/neslop/releases/download/v2.2.0/neslop-2.2.0.zip
+[zip]: https://github.com/milanrybovic/neslop/releases/download/v2.3.0/neslop-2.3.0.zip
+[release]: https://github.com/milanrybovic/neslop/releases/tag/v2.3.0
+[sk]: https://github.com/milanrybovic/neslop/releases/download/v2.2.0/neslop-2.2.0.zip
 [guide]: https://milanrybovic.sk/neslop/

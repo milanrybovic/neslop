@@ -1,4 +1,4 @@
 interface:
   display_name: "NESLOP!"
-  short_description: "Prvá pomoc pri otrave generickou grafikou."
-  default_prompt: "Použi $neslop na nový plagát alebo redizajn existujúceho z fotky. Najprv sa ma krátko opýtaj."
+  short_description: "Design or rework posters, invitations and price lists"
+  default_prompt: "Use $neslop to design a poster from my brief or redesign one from a photo. Ask me a few questions first."
