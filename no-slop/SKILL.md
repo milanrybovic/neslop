@@ -1,11 +1,11 @@
 ---
-name: neslop
+name: no-slop
 description: "Design a poster, invitation, sign, price list or static ad from a brief, or redesign one from a photo or file. Use for requests to improve a layout, fix hard-to-read type, critique a poster, remove a generic AI look or write an image prompt for a specific design. Start with a short conversation and offer three distinct concepts by default. Exclude standalone copywriting, video and photo retouching."
 ---
 
-# NESLOP!
+# NO-SLOP!
 
-**Milan Rybovič** · Version 2.3.0
+**Milan Rybovič** · Version 2.4.0
 
 *First aid for generic graphics.*
 
@@ -314,7 +314,7 @@ At delivery, keep the explanation short.
 - State assumptions and list any **[MISSING]** details.
 - For print, include a short production note.
 
-Keep the NESLOP! name, its author's name, the skill tagline and concept numbers off the artwork unless requested. If generation stops at a limit, deliver finished concepts and prompts for the rest. On “continue,” resume at the first missing concept with the original numbering.
+Keep the NO-SLOP! name, its author's name, the skill tagline and concept numbers off the artwork unless requested. If generation stops at a limit, deliver finished concepts and prompts for the rest. On “continue,” resume at the first missing concept with the original numbering.
 
 ## C. Revision
 

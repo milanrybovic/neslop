@@ -1,0 +1,4 @@
+interface:
+  display_name: "NO-SLOP!"
+  short_description: "Design or rework posters, invitations and price lists"
+  default_prompt: "Use $no-slop to design a poster from my brief or redesign one from a photo. Ask me a few questions first."
